@@ -1,0 +1,70 @@
+{
+  "lines": [
+    "tri_dao",
+    "sinh_dao",
+    "tam_dao",
+    "van_menh",
+    "thai_duong"
+  ],
+  "classes": {
+    "tri_dao": [
+      "cum_0",
+      "cum_1",
+      "cum_2",
+      "cum_3"
+    ],
+    "sinh_dao": [
+      "cum_0",
+      "cum_1",
+      "cum_2",
+      "cum_3"
+    ],
+    "tam_dao": [
+      "cum_0",
+      "cum_1",
+      "cum_2",
+      "cum_3"
+    ],
+    "van_menh": [
+      "cum_0",
+      "cum_1",
+      "cum_2"
+    ],
+    "thai_duong": [
+      "cum_0",
+      "cum_1",
+      "cum_2"
+    ]
+  },
+  "img_size": 224,
+  "meanings": {
+    "tri_dao": {
+      "cum_0": "Chưa đặt ý nghĩa — hãy chỉnh sửa trong labels.json",
+      "cum_1": "Chưa đặt ý nghĩa — hãy chỉnh sửa trong labels.json",
+      "cum_2": "Chưa đặt ý nghĩa — hãy chỉnh sửa trong labels.json",
+      "cum_3": "Chưa đặt ý nghĩa — hãy chỉnh sửa trong labels.json"
+    },
+    "sinh_dao": {
+      "cum_0": "Chưa đặt ý nghĩa — hãy chỉnh sửa trong labels.json",
+      "cum_1": "Chưa đặt ý nghĩa — hãy chỉnh sửa trong labels.json",
+      "cum_2": "Chưa đặt ý nghĩa — hãy chỉnh sửa trong labels.json",
+      "cum_3": "Chưa đặt ý nghĩa — hãy chỉnh sửa trong labels.json"
+    },
+    "tam_dao": {
+      "cum_0": "Chưa đặt ý nghĩa — hãy chỉnh sửa trong labels.json",
+      "cum_1": "Chưa đặt ý nghĩa — hãy chỉnh sửa trong labels.json",
+      "cum_2": "Chưa đặt ý nghĩa — hãy chỉnh sửa trong labels.json",
+      "cum_3": "Chưa đặt ý nghĩa — hãy chỉnh sửa trong labels.json"
+    },
+    "van_menh": {
+      "cum_0": "Chưa đặt ý nghĩa — hãy chỉnh sửa trong labels.json",
+      "cum_1": "Chưa đặt ý nghĩa — hãy chỉnh sửa trong labels.json",
+      "cum_2": "Chưa đặt ý nghĩa — hãy chỉnh sửa trong labels.json"
+    },
+    "thai_duong": {
+      "cum_0": "Chưa đặt ý nghĩa — hãy chỉnh sửa trong labels.json",
+      "cum_1": "Chưa đặt ý nghĩa — hãy chỉnh sửa trong labels.json",
+      "cum_2": "Chưa đặt ý nghĩa — hãy chỉnh sửa trong labels.json"
+    }
+  }
+}

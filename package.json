@@ -1,0 +1,22 @@
+{
+  "name": "palmistry-ai-web",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "vite build",
+    "preview": "vite preview --host 0.0.0.0",
+    "prepare:model": "node scripts/prepare-model.mjs",
+    "test:model": "node scripts/validate-model.mjs",
+    "test:numerology": "node scripts/test-numerology.mjs",
+    "test:lines": "node scripts/test-line-measurement.mjs"
+  },
+  "dependencies": {
+    "@mediapipe/tasks-vision": "^0.10.22-rc.20250304",
+    "@tensorflow/tfjs": "^4.22.0"
+  },
+  "devDependencies": {
+    "vite": "^7.2.2"
+  }
+}

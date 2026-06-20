@@ -1,0 +1,13 @@
+node_modules/
+dist/
+.upstream-palmistry/
+.DS_Store
+*.log
+
+# Training artifacts are retained locally but are not required by the web app.
+embeddings.npy
+palm_model.keras
+palm_tfjs_export.zip
+pseudo_labels.csv
+palm_tfjs_export_package/
+tfjs_model/
